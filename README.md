@@ -11,10 +11,10 @@
 * **Çift Dil ve Tema:** TR/EN dil geçişi, koyu/açık tema ve çevrimdışı kullanım
 
 ## Tanıtım Videosu
-https://github.com/user-attachments/assets/44d007fe-e91a-4f86-97f1-2041fb7c18c9
+https://github.com/user-attachments/assets/
 
 ## Örnek Veri Şeması
-Gerçek veriler yerine yalnızca yapıyı göstermek için `data/schema.example.json` dosyası paylaşılacaktır.
+Gerçek veriler yerine yalnızca yapıyı göstermek için [`data/schema.example.json`](data/schema.example.json) dosyası depoda yer almaktadır.
 
 ## İletişim & Geliştirici
 * GitHub: [@ozgurkoraymelek](https://github.com/ozgurkoraymelek)
