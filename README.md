@@ -2,7 +2,7 @@
 
 **Aslan Teknik**, beyaz eşya ve HVAC teknisyenleri için tasarlanmış; **çevrimdışı (offline) çalışan**, **Türkçe / İngilizce** çift dil destekli mobil teknik referans uygulamasıdır.
 
-> **Not:** Bu depo yalnızca tanıtım videosu ve proje genel bakışı içindir. Uygulamanın kaynak kodları ve ticari yayına hazırlanan veri seti, veri koruma ve yayın süreçleri nedeniyle **özel (private)** olarak tutulmaktadır.
+> **Not:** Bu depo yalnızca tanıtım videosu ve proje genel bakışı içindir. Uygulamanın kaynak kodları ve ticari yayına hazırlanan veri seti, veri koruma ve yayın süreçleri nedeniyle herkese açık paylaşılmamaktadır.
 
 ## Öne Çıkan Özellikler
 * **Geniş Marka ve Kayıt Desteği:** 34 marka, 2.097 hata kodu ve 55 sensör eğrisi
