@@ -11,7 +11,7 @@
 * **Çift Dil ve Tema:** TR/EN dil geçişi, koyu/açık tema ve çevrimdışı kullanım
 
 ## Tanıtım Videosu
-[Aslan Teknik Tanıtım Videosu (v0.1-demo)](https://github.com/ozgurkoraymelek/aslan-teknik-showcase/releases/tag/v0.1-demo)
+https://github.com/user-attachments/assets/44d007fe-e91a-4f86-97f1-2041fb7c18c9
 
 ## Örnek Veri Şeması
 Gerçek veriler yerine yalnızca yapıyı göstermek için `data/schema.example.json` dosyası paylaşılacaktır.
