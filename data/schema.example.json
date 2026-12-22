@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "locale_default": "tr",
+  "supported_locales": ["tr", "en"],
+  "brand": {
+    "id": "example-brand",
+    "name": "EXAMPLE BRAND",
+    "category": "hvac_split",
+    "is_locked_preview": false
+  },
+  "error_codes": [
+    {
+      "code": "E0",
+      "severity": "warning",
+      "subsystem": "sensor",
+      "title": {
+        "tr": "Örnek sensör devre hatası (temsili)",
+        "en": "Sample sensor circuit fault (placeholder)"
+      },
+      "description": {
+        "tr": "Şema doğrulaması için kullanılan sahte kayıt.",
+        "en": "Placeholder record used for schema verification."
+      },
+      "check_steps": {
+        "tr": [
+          "Soket bağlantısını kontrol et",
+          "Direnç değerini referans eğriyle kıyasla"
+        ],
+        "en": [
+          "Inspect connector seating",
+          "Compare resistance against reference curve"
+        ]
+      },
+      "related_sensor_curve_id": "ntc-10k-b3950"
+    }
+  ],
+  "sensor_curves": [
+    {
+      "id": "ntc-10k-b3950",
+      "label": "NTC 10K (Sample)",
+      "unit": "kOhm",
+      "points": [
+        { "temp_c": 25, "value": 10.0 }
+      ]
+    }
+  ],
+  "source_meta": {
+    "note": "Non-production sample schema; real dataset is kept private."
+  }
+}
